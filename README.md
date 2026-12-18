@@ -1,23 +1,13 @@
-# Simple Calculator (C++)
+# C++ Expression Calculator
 
-A menu-driven console calculator created as a beginner/intermediate C++ practice project.
+A C++ console expression evaluator using the Shunting Yard algorithm and stacks (`std::stack` and `std::vector`) with no exceptions.
 
 ## Features
-- Addition, subtraction, multiplication, and division
-- Modulus for whole numbers
-- Power and square-root operations
-- Input validation and checks for division/modulus by zero
-- Repeating menu until the user exits
+- Evaluates full expressions with `+`, `-`, `*`, `/`, `%`, `^`, and `sqrt(...)`
+- Supports operator precedence, right-associative powers, parentheses, and unary `+`/`-`
+- Validates input (rejects blank lines, invalid decimals, division/modulo by zero, negative `sqrt`, and mismatched parentheses)
 
-## Run
-Compile with a C++ compiler:
-
+## Build and Run
 ```bash
-g++ -std=c++17 -Wall -Wextra main.cpp -o calculator
-./calculator
-```
-
-On Windows, run `calculator.exe` after compiling.
-
-## Concepts practiced
-Functions, loops, conditionals, switch statements, input validation, numeric operations.
+g++ -std=c++17 main.cpp -o calc
+./calc
